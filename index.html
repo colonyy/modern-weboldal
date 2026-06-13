@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern interaktív weboldal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Modern Weboldal</h1>
+        <nav>
+            <ul>
+                <li><a href="#egy">Kezdőlap</a></li>
+                <li><a href="#ketto">Bemutató</a></li>
+                <li><a href="#harom">Témák</a></li>
+                <li><a href="#negy">Galéria</a></li>
+                <li><a href="#ot">Kapcsolat</a></li>
+            </ul>
+        </nav>
+        <button id="temagomb" onclick="darkMode()">Sötét mód</button>
+    </header>
+
+    <section class="udvozlo" id="egy">
+        <h1>Üdvözöllek az interaktív weboldalon!</h1>
+        <p>Ez az oldal HTML, CSS és JavaScript segítségével készült.</p>
+        <button id="udvozlogomb" onclick="udvozlo()">Kattints ide</button>
+        <p id="szoveg" class="js_szoveg"></p>
+    </section>
+
+    <div class="container">
+
+        <div class="kartya">
+            <h1>Személyes üdvözlés</h1>
+            <p>Írd be a neved, majd kattints ki a mezőből.</p>
+            <input onchange="koszontes()" id="inputmezo" placeholder="Írd ide a neved">
+            <p id="szoveg2" class="js_szoveg"></p>
+        </div>
+
+        <div class="kartya" id="ketto">
+            <h1>Kiemelt témák</h1>
+            <p>A gomb megnyomásával JavaScript írja ki a kártyákat egy tömbből.</p>
+            <button id="kartyamegjelenitogomb" onclick="rejtettKartyak()">Kártyák megjelenítése</button>
+            <div class="rejtettkartya" id="rejtettkartya">
+                <div class="rkartya">
+                    <h1>Gyorsaság</h1>
+                    <p>A modern weboldalak gyorsan reagálnak a felhasználó műveleteire.</p>
+                    <button onclick="gyorsasag()">Részletek</button>
+                </div>
+                <div class="rkartya">
+                    <h1>Kreativitás</h1>
+                    <p>A CSS segítségével látványos és egyedi megjelenést készíthetünk.</p>
+                    <button onclick="kreativitas()">Részletek</button>
+                </div>
+                <div class="rkartya">
+                    <h1>Tanulás</h1>
+                    <p>A JavaScript lehetővé teszi, hogy az oldal interaktív legyen.</p>
+                    <button onclick="tanulas()">Részletek</button>
+                </div>
+            </div>
+            <p id="rejtettszoveg" class="js_szoveg"></p>
+        </div>
+
+        <div class="kartya" id="harom">
+            <h1>Válassz egy témát!</h1>
+            <p>Kattints az egyik gombra, és az oldal más-más szöveget ír ki.</p>
+            <button id="sport" onclick="sport()">Sport</button>
+            <button id="zene" onclick="zene()">Zene</button>
+            <button id="film" onclick="film()">Film</button>
+            <p id="szoveg3" class="js_szoveg"></p>
+        </div>
+
+        <div class="kartya" id="negy">
+            <h1>Galéria</h1>
+            <p>Húzd az egeret a képek fölé!</p>
+            <button class="kep">Kép 1</button>
+            <button class="kep">Kép 2</button>
+            <button class="kep">Kép 3</button>
+        </div>
+
+        <div class="kartya">
+            <h1>Tetszik számláló</h1>
+            <p>Ha tetszik az oldal, nyomd meg a gombot!</p>
+            <button onclick="tetszik()">Tetszik</button>
+            <p id="szoveg4" class="js_szoveg">Tetszések száma: 0</p>
+        </div>
+
+        <div class="kartya" id="ot">
+            <h1>Kapcsolat</h1>
+            <p>Töltsd ki az űrlapot, majd kattints a küldés gombra.</p>
+            <input id="nev" placeholder="Név" type="name">
+            <br>
+            <input id="email" placeholder="E-mail" type="email">
+            <br>
+            <input id="uzenet" placeholder="Üzenet" type="text">
+            <br>
+            <button onclick="kuldes()">Küldés</button>
+            <p id="szoveg5" class="js_szoveg"></p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p style="margin-bottom: 20px;">Készítette: Virág Csaba</p>
+        <p>Interaktív weboldal HTML, CSS és JavaScript használatával</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

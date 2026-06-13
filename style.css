@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    transition: 0.5s;
+    background: rgb(255, 255, 234);
+}
+
+header {
+    padding: 30px;
+    background: rgb(22, 22, 22);
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    margin: 5px;
+    padding-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: orange;
+    transition: 0.5s;
+}
+
+#temagomb {
+    margin-top: 30px;
+    border: none;
+    background: #3f3f3f;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#temagomb:hover {
+    transition: 0.5s;
+    background: orange;
+    color: black;
+}
+
+.udvozlo {
+    background: linear-gradient(90deg, lightblue, rgb(230, 173, 230));
+    padding: 75px;
+    text-align: center;
+    color: white;
+}
+
+.udvozlo h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+#udvozlogomb {
+    margin-top: 20px;
+    border: none;
+    background: #3f3f3f;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#udvozlogomb:hover {
+    transition: 0.5s;
+    background: orange;
+    color: black;
+}
+
+#szoveg {
+    margin-top: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.kartya {
+    margin-top: 40px;
+    display: block;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: gray 2px 2px 10px;
+}
+
+.kartya h1 {
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.kartya p {
+    margin-bottom: 20px;
+}
+
+.kartya button {
+    border: none;
+    background: #3f3f3f;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    gap: 20px;
+    font-weight: bold;
+}
+
+.kartya button:hover {
+    transition: 0.5s;
+    background: orange;
+    color: black;
+}
+
+.kartya input {
+    border: 5px 10px rgb(172, 172, 172);
+    border-radius: 10px;
+    padding: 10px;
+    width: 45%;
+    margin-bottom: 20px;
+}
+
+.js_szoveg {
+    margin-top: 20px;
+}
+
+#fasz {
+    background: linear-gradient(red, yellow);
+    padding: 20px;
+}
+
+.kartya .kep {
+    transition: 0.5s;
+    background: linear-gradient(90deg, rgb(255, 152, 152), rgb(255, 188, 188));
+    padding: 60px 70px;
+    margin-right: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.kartya .kep:hover {
+    transition: 0.5s;
+    background: linear-gradient(120deg, rgb(255, 194, 81), rgb(255, 152, 152));
+    color: white;
+    padding: 65px 75px;
+}
+
+footer {
+    background: rgb(22, 22, 22);
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+#uzenet {
+    padding-bottom: 100px;
+}
+
+.dark {
+    transition: 0.5s;
+    background: rgb(22, 22, 22);
+    color: white;
+}
+
+.dark .kartya {
+    background: rgb(22, 22, 22);
+    color: white;
+    box-shadow: gray 2px 2px 10px;
+}
+
+.dark .kartya input {
+    background: rgb(22, 22, 22);
+    color: white;
+}
+
+.dark .rkartya {
+    background: rgb(22, 22, 22);
+    color: white;
+    box-shadow: gray 2px 2px 10px;
+}
+
+#rejtettkartya {
+    display: none;
+}
+
+.rkartya {
+    transition: 0.5s;
+    margin-top: 40px;
+    margin-right: 20px;
+    display: block;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: gray 2px 2px 10px;
+}
+
+.rkartya:hover {
+    transition: 0.5s;
+    background: lightblue;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
